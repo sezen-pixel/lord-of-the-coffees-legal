@@ -1,2 +1,4 @@
 .DS_Store
 APP-STORE-CONNECT.md
+.hallmark/
+__pycache__/
