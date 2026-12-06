@@ -27,10 +27,17 @@ T = {
         "ctaNote": "iPhone’da TestFlight ile ücretsiz.",
         "android": "Android sürümü de yolda.",
         "shotsLabel": "Dükkâna bir göz at",
-        "shots": [("firin", "Yeşili yakala, tatlıyı fırından çıkar."), ("cay", "Çayı doldur, aman taşırma."), ("malzeme", "Fincan, su, çay, limon: tezgâh hazır.")],
         "howH": "Nasıl oynuyoruz?",
         "how": [("Barista sensin", "Espresso için önce kahveyi öğüt, sonra çek. Az çekersen sulu olur, fazla beklersen taşar. Çay, tatlı ve yemek de aynı özeni ister."), ("Siparişi yetiştir", "Müşteriler tezgâhta sipariş verip boş bir masaya oturur. Doğru siparişi zamanında götür, bahşişi kap!"), ("Ekibini kur", "Kahveyi hazırlayacak bir çalışan, servise bakacak bir garson tut. Yeni istasyonlar, yeni tarifler, yepyeni mekânlar aç.")],
-        "howShots": [("buhar", "Espresso makinesi ve süt köpürtücü: latte hazır."), ("kasa", "Kasada sipariş veren bir müşteri, arkada masalar."), ("ocak", "Ocak: basılı tut, yeşil bantta bırak.")],
+        "tape": "Ücretsiz! iPhone’da açık&nbsp;beta",
+        "heroPlay": ("kafe", "Oyundan bir an: müşteriler kapıdan girip masalara oturuyor."),
+        "howPlay": [("espresso", "Birinci şahıs: espresso makinesinde kahve çekiliyor."), ("servis", "Latte, masada bekleyen müşteriye götürülüyor."), ("kadro", "Çalışanlar tezgâhta ve salonda iş başında.")],
+        "reelP": "Hepsi oyunun içinden, olduğu gibi.",
+        "reel": [("latte", "Latte sanatı"), ("cay", "Semaverden çay"), ("firin", "Fırından taze"), ("kasa", "Kasada sıra"), ("mekan", "Yeni bir mekân"), ("susle", "Tatlıyı süsle")],
+        "menuH": "Menüden birkaç parça",
+        "menuP": "Oyundaki modellerin ta kendisi. Parmağınla çevir, yakından bak.",
+        "menuHint": "Sürükle, çevir.",
+        "dishes": [("espresso-makinesi", "Espresso makinesi"), ("turkkahve", "Türk kahvesi"), ("baklava", "Baklava")],
         "factsH": "Aklında olsun",
         "facts": ["Tamamen ücretsiz", "İnternetsiz oynanır", "Üyelik istemez", "Türkçe ve İngilizce"],
         "jamH": "Bir oyun daha?",
@@ -59,14 +66,21 @@ T = {
         "ctaNote": "A free café game for iPhone, through TestFlight.",
         "android": "An Android version is on the way.",
         "shotsLabel": "Scenes from the game",
-        "shots": [("firin", "Oven: take it out in the green band."), ("cay", "Tea: pour without spilling."), ("malzeme", "The counter: cups, water, tea, lemon.")],
         "howH": "How it plays",
         "how": [
             ("Brew it by hand", "Espresso takes two steps: grind, then pull. Pull too little and it is weak, wait too long and it spills over. Tea, desserts and food need the same care."),
             ("Serve at the table", "Guests order at the counter, take a free table and wait. Bring the right order in time and collect the tip."),
             ("Grow the shop", "Hire a worker who brews and a waiter who serves. Open new stations, new recipes and new venues."),
         ],
-        "howShots": [("buhar", "The espresso machine and milk frother: a latte is ready."), ("kasa", "A guest ordering at the register, tables behind."), ("ocak", "The stove: hold, then release in the green band.")],
+        "tape": "Free, in public&nbsp;beta on iPhone",
+        "heroPlay": ("kafe", "A moment from the game: guests walk in and take their tables."),
+        "howPlay": [("espresso", "First person: pulling a shot on the espresso machine."), ("servis", "A latte goes to a guest waiting at a table."), ("kadro", "The staff at work behind the counter and on the floor.")],
+        "reelP": "All of it straight from the game.",
+        "reel": [("latte", "Latte art"), ("cay", "Tea from the samovar"), ("firin", "Fresh from the oven"), ("kasa", "A queue at the till"), ("mekan", "A new venue"), ("susle", "Decorate the dessert")],
+        "menuH": "A few things off the menu",
+        "menuP": "The very models from the game. Turn them with your finger and take a close look.",
+        "menuHint": "Drag to turn.",
+        "dishes": [("espresso-makinesi", "The espresso machine"), ("turkkahve", "Turkish coffee"), ("baklava", "Baklava")],
         "factsH": "In short",
         "facts": ["Free", "Plays offline", "No account needed", "Turkish and English"],
         "jamH": "Want more games?",
@@ -102,7 +116,7 @@ CSS = """
   --color-edge:oklch(80% 0.04 72);--color-fringe:oklch(98.5% 0.012 85);
   --color-roast:oklch(27% 0.045 45);--color-roast-ink:oklch(95% 0.02 80);--color-roast-muted:oklch(82% 0.035 70);--color-roast-edge:oklch(18% 0.03 45);
   --color-accent:oklch(82% 0.135 82);--color-accent-deep:oklch(64% 0.13 70);--color-accent-ink:oklch(24% 0.035 50);
-  --color-link:oklch(46% 0.1 45);--color-numeral:oklch(52% 0.11 65);--color-focus:oklch(52% 0.14 250);--color-shade:oklch(20% 0.03 45);
+  --color-phone:oklch(22% 0.03 45);--color-link:oklch(46% 0.1 45);--color-numeral:oklch(52% 0.11 65);--color-focus:oklch(52% 0.14 250);--color-shade:oklch(20% 0.03 45);
   --font-display:"Bricolage Grotesque",ui-rounded,system-ui,sans-serif;
   --font-body:"Atkinson Hyperlegible",ui-sans-serif,system-ui,sans-serif;
   --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--space-10:128px;
@@ -118,7 +132,7 @@ CSS = """
   --color-paper:oklch(20% 0.025 50);--color-paper-2:oklch(24% 0.03 50);--color-card:oklch(27% 0.032 50);
   --color-ink:oklch(94% 0.02 80);--color-muted:oklch(80% 0.03 72);--color-rule:oklch(35% 0.035 50);
   --color-edge:oklch(15% 0.025 45);--color-fringe:oklch(33% 0.035 50);
-  --color-roast:oklch(31% 0.05 45);--color-roast-edge:oklch(22% 0.04 45);--color-numeral:var(--color-accent);
+  --color-roast:oklch(36% 0.055 45);--color-roast-edge:oklch(22% 0.04 45);--color-phone:oklch(12% 0.02 45);--color-numeral:var(--color-accent);
   --color-accent-deep:oklch(58% 0.12 68);
   --color-link:oklch(80% 0.09 60);--color-focus:oklch(78% 0.12 250);--color-shade:oklch(5% 0.01 45);
 }}
@@ -153,43 +167,64 @@ p{margin:0}
 .brand img{width:40px;height:40px;border-radius:var(--space-3)}
 .brand:hover{color:var(--color-link)}
 
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-7);align-items:center;padding-top:var(--space-6);padding-bottom:var(--space-9)}
+/* hero: the game running in a phone, the espresso machine standing beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-7);align-items:center;padding-top:var(--space-5);padding-bottom:var(--space-9)}
 .hero h1{font-size:var(--text-display);line-height:1;letter-spacing:-.035em;margin-bottom:var(--space-5)}
 .lede{font-size:clamp(19px,1.2vw + 13px,23px);max-width:30ch;margin-bottom:var(--space-6)}
 .note{font-size:var(--text-small);color:var(--color-muted);margin-top:var(--space-5);max-width:42ch;text-wrap:pretty}
-.tray{position:relative;min-height:440px}
-.tray::before{content:"";position:absolute;inset:var(--space-6) 0 var(--space-4);background:var(--grain),var(--color-roast);filter:var(--shadow-paper);clip-path:var(--torn-all)}
-.ticket{position:absolute;margin:0;width:min(46%,250px);background:var(--color-card);padding:var(--space-2);border-radius:20px;box-shadow:var(--shadow-card);rotate:var(--tilt)}
-.ticket img{border-radius:14px;aspect-ratio:3/4;object-fit:cover;width:100%}
-.ticket:nth-child(1){--tilt:-6deg;left:4%;top:18%}
-.ticket:nth-child(2){--tilt:2deg;left:50%;translate:-50% 0;top:2%;z-index:1;width:min(54%,300px)}
-.ticket:nth-child(3){--tilt:7deg;right:4%;top:22%}
-@media (max-width:620px){.tray{min-height:380px}.ticket{width:44%}.ticket:nth-child(2){width:56%}}
+.stage{position:relative;display:grid;place-items:center;min-height:520px}
+.stage::before{content:"";position:absolute;inset:8% 0 4%;background:var(--grain),var(--color-roast);filter:var(--shadow-paper);clip-path:var(--torn-all)}
+.phone{position:relative;margin:0;width:min(62vw,300px);aspect-ratio:9/16;border-radius:36px;padding:var(--space-3);background:var(--color-phone);box-shadow:var(--shadow-card),0 30px 60px -30px color-mix(in oklab,var(--color-shade) 70%,transparent);rotate:var(--tilt,-3deg)}
+.phone video,.phone img{width:100%;height:100%;object-fit:cover;border-radius:27px;display:block;background:var(--color-roast)}
+.stage .phone{z-index:1}
+.stage .prop{position:absolute;z-index:2;width:min(38vw,210px);right:-2%;bottom:2%;rotate:6deg;filter:drop-shadow(4px 10px 10px color-mix(in oklab,var(--color-shade) 35%,transparent))}
+.stage .tape{position:absolute;z-index:2;left:0;top:12%;rotate:-5deg;background:var(--grain),var(--color-accent);color:var(--color-accent-ink);font:800 var(--text-small)/1.2 var(--font-display);padding:var(--space-3) var(--space-4);border-radius:6px;max-width:16ch;box-shadow:var(--shadow-card)}
+.stage .tape::before{content:"";position:absolute;left:50%;top:-10px;width:56px;height:20px;translate:-50% 0;rotate:3deg;background:color-mix(in oklab,var(--color-card) 70%,transparent)}
 @media (min-width:960px){
-  .hero{grid-template-columns:minmax(0,6fr) minmax(0,5fr);min-height:calc(100svh - 80px);max-height:880px;padding-bottom:var(--space-8)}
-  .tray{min-height:540px}
+  .hero{grid-template-columns:minmax(0,6fr) minmax(0,5fr);min-height:calc(100svh - 80px);max-height:900px;padding-bottom:var(--space-8)}
+  .stage{min-height:600px}.phone{width:300px}.stage .tape{left:-4%}
 }
 
 /* torn edges */
 .torn{position:relative;filter:var(--shadow-paper)}
 .torn > .sheet{background:var(--grain),var(--sheet);clip-path:var(--torn-all)}
 
-/* how it plays */
+/* how it plays: each step is a loop of the real game */
 .section{padding-top:var(--space-10);padding-bottom:var(--space-10)}
-.section > h2,.section-head{font-size:var(--text-section);line-height:1.02;letter-spacing:-.025em;margin-bottom:var(--space-8)}
-.steps{display:grid;gap:var(--space-8);list-style:none;margin:0;padding:0;counter-reset:n}
+.section > h2,.section-head h2{font-size:var(--text-section);line-height:1.02;letter-spacing:-.025em;margin-bottom:var(--space-4)}
+.section-head{margin-bottom:var(--space-8)}
+.section-head p{color:var(--color-muted);max-width:48ch}
+.section > h2{margin-bottom:var(--space-8)}
+.steps{display:grid;gap:var(--space-9);list-style:none;margin:0;padding:0;counter-reset:n}
 .step{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-6);align-items:center}
-.step figure{margin:0;justify-self:center;width:min(100%,320px);background:var(--color-card);padding:var(--space-3);border-radius:var(--radius-card);box-shadow:var(--shadow-card);rotate:var(--tilt,-2deg)}
-.step figure img{border-radius:16px;width:100%}
-.step:nth-child(2) figure{--tilt:2deg}
+.step .phone{justify-self:center;width:min(70vw,270px);--tilt:-2deg}
+.step:nth-child(2) .phone{--tilt:2deg}
 .step h3{font-size:clamp(26px,1.6vw + 16px,34px);line-height:1.08;margin-bottom:var(--space-3);display:flex;align-items:baseline;gap:var(--space-3)}
 .step h3::before{counter-increment:n;content:counter(n);font-size:var(--text-section);line-height:.9;color:var(--color-numeral)}
-.step p{color:var(--color-muted);max-width:36ch;font-size:clamp(18px,.6vw + 14px,21px);text-wrap:pretty}
+.step p{color:var(--color-muted);max-width:45ch;font-size:clamp(18px,.6vw + 14px,21px);text-wrap:pretty}
 @media (min-width:860px){
   .step{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-8)}
-  .step:nth-child(2) figure{order:2}
+  .step:nth-child(2) .phone{order:2}
 }
+
+/* the menu in 3D: the game's own models, turn them by hand */
+.menu{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-5)}
+.dish{position:relative;margin:0;background:var(--grain),var(--color-card);border-radius:var(--radius-card);box-shadow:inset 0 0 0 1px var(--color-rule);overflow:hidden}
+.dish model-viewer::part(default-progress-bar){display:none}
+.dish model-viewer,.dish > img{display:block;width:100%;aspect-ratio:1;height:auto;background:transparent;--poster-color:transparent}
+.dish figcaption{position:absolute;left:var(--space-5);bottom:var(--space-4);font:800 var(--text-title)/1.1 var(--font-display)}
+.dish--big model-viewer,.dish--big > img{aspect-ratio:4/3}
+@media (min-width:860px){.menu{grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:auto auto}.dish--big{grid-row:span 2}.dish--big model-viewer,.dish--big > img{aspect-ratio:auto;height:100%;min-height:520px}}
+.hint{font-size:var(--text-small);color:var(--color-muted);margin-top:var(--space-4)}
+
+/* a shift in pictures: fresh stills, swipe sideways */
+.reel{display:grid;grid-auto-flow:column;grid-auto-columns:min(56vw,240px);gap:var(--space-5);overflow-x:auto;scroll-snap-type:x mandatory;padding:var(--space-5) var(--space-5) var(--space-6);margin:0;list-style:none;scrollbar-width:thin;max-width:var(--page);margin-inline:auto}
+.reel li{scroll-snap-align:center}
+@media (min-width:860px){.reel{mask-image:linear-gradient(90deg,var(--color-ink) 88%,transparent)}}
+.reel .phone{width:100%;padding:var(--space-2);border-radius:30px;--tilt:0deg}
+.reel .phone img{border-radius:22px}
+.reel li:nth-child(odd) .phone{--tilt:-1.5deg}.reel li:nth-child(even) .phone{--tilt:1.5deg;translate:0 var(--space-4)}
+.reel figcaption{font-size:var(--text-small);color:var(--color-muted);margin-top:var(--space-4);text-align:center}
 
 /* facts on the gold band */
 .band{--sheet:var(--color-accent);color:var(--color-accent-ink)}
@@ -207,11 +242,10 @@ p{margin:0}
 .beta ol{margin:0;padding:0;list-style:none;display:grid;gap:var(--space-5);counter-reset:s}
 .beta li{position:relative;padding-left:var(--space-8);max-width:52ch;color:var(--color-roast-muted)}
 .beta li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:-4px;width:40px;height:40px;display:grid;place-items:center;border-radius:var(--radius-pill);background:var(--color-accent);color:var(--color-accent-ink);font:800 19px/1 var(--font-display)}
-.beta .go{align-self:end;justify-self:start}
-@media (min-width:960px){.beta .wrap{grid-template-columns:minmax(0,7fr) minmax(0,4fr);align-items:end}}
+.beta .go{justify-self:start}
 
 /* Lord of the Games */
-.jam{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-5);align-items:center;background:var(--grain),var(--color-paper-2);border-radius:var(--radius-card);padding:var(--space-8) var(--space-6)}
+.jam{max-width:760px;display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-5);align-items:center;background:var(--grain),var(--color-paper-2);border-radius:var(--radius-card);padding:var(--space-8) var(--space-6)}
 .jam h2{font-size:var(--text-section);line-height:1.02;margin-bottom:var(--space-4)}
 .jam p{max-width:52ch;color:var(--color-muted)}
 .jam .btn{justify-self:start}
@@ -221,18 +255,45 @@ footer{padding:var(--space-8) 0 var(--space-9);color:var(--color-muted);font-siz
 footer nav{display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-6);font-size:var(--text-body);margin-bottom:var(--space-3)}
 footer a{min-height:44px;display:inline-flex;align-items:center;color:var(--color-ink)}
 
-/* one reveal: the tickets settle in, visible by default */
+/* motion: one scroll-in reveal and the hover lift on the phones; all of it off under reduced motion, content visible without script */
 @media (prefers-reduced-motion:no-preference){
-  .ticket{animation:settle var(--dur-enter) var(--ease-snap) both}
-  .ticket:nth-child(2){animation-delay:80ms}.ticket:nth-child(3){animation-delay:160ms}
-  @keyframes settle{from{opacity:0;translate:0 var(--space-6)}}
-  .ticket:nth-child(2){animation-name:settle-mid}
-  @keyframes settle-mid{from{opacity:0;translate:-50% var(--space-6)}}
+  .js .reveal{opacity:0;translate:0 var(--space-6);transition:opacity var(--dur-enter) var(--ease-snap),translate var(--dur-enter) var(--ease-snap)}
+  .js .reveal.in{opacity:1;translate:0 0}
+  .phone{transition:rotate var(--dur-enter) var(--ease-snap),translate var(--dur-enter) var(--ease-snap)}
+  .phone:hover{rotate:0deg;translate:0 -6px}
+  .stage .prop{animation:bob 4.8s ease-in-out infinite alternate}
+  @keyframes bob{to{translate:0 -10px;rotate:2deg}}
 }
 @media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover,.btn:active{translate:0 0}}
 """
 
 APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>'
+JS = """
+(() => {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const vids = [...document.querySelectorAll("video[data-auto]")];
+  vids.forEach(v => { v.controls = reduce; });
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const el = e.target;
+    if (el.tagName === "VIDEO") { if (reduce) return; e.isIntersecting ? el.play().catch(() => {}) : el.pause(); return; }
+    if (e.isIntersecting) { el.classList.add("in"); io.unobserve(el); }
+  }), { threshold: 0.25 });
+  vids.forEach(v => io.observe(v));
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+  const menu = document.getElementById("menu-3d");
+  if (menu) {
+    const near = new IntersectionObserver(es => {
+      if (!es.some(e => e.isIntersecting)) return;
+      near.disconnect();
+      menu.querySelectorAll("model-viewer[data-src]").forEach(m => { m.src = m.dataset.src; if (reduce) m.removeAttribute("auto-rotate"); });
+      const s = document.createElement("script"); s.type = "module"; s.src = "ROOT/assets/3d/model-viewer.min.js"; document.head.appendChild(s);
+    }, { rootMargin: "600px 0px" });
+    near.observe(menu);
+  }
+})();
+"""
+
+
 def torn(seed: int, n: int = 56, amp: int = 9) -> str:
     """A clip-path polygon with ragged top and bottom edges, from a seeded value noise (same every build)."""
     import random
@@ -265,14 +326,24 @@ def page(lang: str) -> str:
         "publisher": {"@type": "Person", "name": "Sezen Soykut"},
         "isPartOf": {"@type": "WebSite", "name": "Lord of the Games", "url": JAM},
     }
-    shots = "\n".join(
-        f'      <figure class="ticket"><img src="{r}assets/shot-{k}.{lang}.webp" width="600" height="800" alt="{cap}" decoding="async"{"" if i == 1 else " fetchpriority=\"low\""}></figure>'
-        for i, (k, cap) in enumerate(t["shots"])
-    )
+    def phone(key, poster_alt, cls="phone", eager=False):
+        src = f"{r}assets/play/{key}.{lang}"
+        return (f'<figure class="{cls}"><video muted loop playsinline controls preload="{"metadata" if eager else "none"}" '
+                f'poster="{src}.webp" aria-label="{poster_alt}" data-auto><source src="{src}.mp4" type="video/mp4"></video></figure>')
+
     how = "\n".join(
-        f'      <li class="step"><figure><img src="{r}assets/shot-{k}.{lang}.webp" width="600" height="800" alt="{alt}" loading="lazy" decoding="async"></figure>'
-        f'<div><h3>{h}</h3><p>{p}</p></div></li>'
-        for (h, p), (k, alt) in zip(t["how"], t["howShots"])
+        f'      <li class="step reveal">{phone(k, alt)}<div><h3>{h}</h3><p>{p}</p></div></li>'
+        for (h, p), (k, alt) in zip(t["how"], t["howPlay"])
+    )
+    reel = "\n".join(
+        f'      <li><figure class="phone"><img src="{r}assets/play/{k}.{lang}.webp" width="540" height="960" alt="{cap}" loading="lazy" decoding="async"></figure></li>'
+        for k, cap in t["reel"]
+    )
+    dishes = "\n".join(
+        f'      <figure class="dish{" dish--big" if i == 0 else ""}"><model-viewer data-src="{r}assets/3d/{k}.glb" poster="{r}assets/3d/{k}.webp" alt="{name}" '
+        f'camera-controls auto-rotate rotation-per-second="18deg" interaction-prompt="none" disable-zoom shadow-intensity="1" camera-orbit="35deg 70deg auto">'
+        f'<img slot="poster" src="{r}assets/3d/{k}.webp" width="480" height="480" alt="{name}" loading="lazy"></model-viewer><figcaption>{name}</figcaption></figure>'
+        for i, (k, name) in enumerate(t["dishes"])
     )
     facts = "".join(f"<li>{f}</li>" for f in t["facts"])
     steps = "".join(f"<li>{s}</li>" for s in t["beta"])
@@ -304,6 +375,7 @@ def page(lang: str) -> str:
 <meta property="og:locale" content="{t['ogLocale']}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<script>document.documentElement.classList.add("js")</script>
 <style>{CSS.replace('ROOT/', r)}{TORN}</style>
 </head>
 <body>
@@ -319,8 +391,10 @@ def page(lang: str) -> str:
     <a class="btn" href="{TESTFLIGHT}">{APPLE}{t['cta']}</a>
     <p class="note">{t['ctaNote']} {t['android']}</p>
   </div>
-  <div class="tray" role="group" aria-label="{t['shotsLabel']}">
-{shots}
+  <div class="stage">
+    <p class="tape">{t['tape']}</p>
+    {phone(t['heroPlay'][0], t['heroPlay'][1], eager=True)}
+    <img class="prop" src="{r}assets/3d/espresso-makinesi.webp" width="480" height="480" alt="">
   </div>
 </div>
 <main id="main">
@@ -329,6 +403,19 @@ def page(lang: str) -> str:
     <ol class="steps">
 {how}
     </ol>
+  </section>
+  <section class="section" aria-labelledby="reel" style="padding-top:0">
+    <div class="wrap section-head reveal"><h2 id="reel">{t['shotsLabel']}</h2><p>{t['reelP']}</p></div>
+    <ul class="reel">
+{reel}
+    </ul>
+  </section>
+  <section class="wrap section" aria-labelledby="menu" id="menu-3d" style="padding-top:0">
+    <div class="section-head reveal"><h2 id="menu">{t['menuH']}</h2><p>{t['menuP']}</p></div>
+    <div class="menu">
+{dishes}
+    </div>
+    <p class="hint">{t['menuHint']}</p>
   </section>
   <section class="torn band" aria-labelledby="facts">
     <div class="sheet"><div class="wrap">
@@ -366,6 +453,7 @@ def page(lang: str) -> str:
     <p>© 2026, {t['publisher']}</p>
   </div>
 </footer>
+<script>{JS.replace("ROOT/", r)}</script>
 </body>
 </html>
 """
